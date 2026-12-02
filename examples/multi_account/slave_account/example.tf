@@ -1,5 +1,5 @@
 provider "aws" {
-  region = "eu-west-2"
+  region = "ca-central-1"
 }
 
 locals {
@@ -28,7 +28,7 @@ module "subnets" {
   version             = "2.0.3"
   name                = local.name
   environment         = local.environment
-  availability_zones  = ["eu-west-2a", "eu-west-2b"]
+  availability_zones  = ["ca-central-1a", "ca-central-1b"]
   vpc_id              = module.vpc.vpc_id
   type                = "private"
   igw_id              = module.vpc.igw_id
