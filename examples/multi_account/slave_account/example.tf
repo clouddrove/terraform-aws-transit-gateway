@@ -25,7 +25,7 @@ module "vpc" {
 #tfsec:ignore:aws-ec2-no-public-ingress-acl # Ingnored because these are basic examples, it can be changed via varibales as per requirement.
 module "subnets" {
   source              = "clouddrove/subnet/aws"
-  version             = "2.0.3"
+  version             = "2.0.4"
   name                = local.name
   environment         = local.environment
   availability_zones  = ["ca-central-1a", "ca-central-1b"]
